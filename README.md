@@ -1,16 +1,52 @@
-## Hi there 👋
+# Olá, eu sou o Kawan
 
-<!--
-**kawan006/kawan006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor em formação, focado em desenvolvimento web e banco de dados. Atualmente estudando JavaScript, HTML, CSS e SQL.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+Sou interessado em tecnologia e estou construindo minha carreira na programação por meio de projetos práticos.
+
+- Objetivo: me tornar desenvolvedor profissional
+- Localização: São Paulo - SP
+- Em constante evolução
+
+---
+
+## Tecnologias
+
+Front-end:
+- HTML
+- CSS
+- JavaScript
+
+Back-end (em aprendizado):
+- Node.js
+- Banco de Dados (MySQL)
+
+---
+
+## Projetos
+
+Em desenvolvimento:
+- Site para ensinar programação básica
+
+---
+
+## Estatísticas
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kawan006&show_icons=true&theme=default)
+
+---
+
+## Contato
+
+- Email: kawanmoreira54@gmail.com
+- LinkedIn: 
+
+---
+
+## Observação
+
+Este perfil é focado no aprendizado contínuo e na construção de projetos práticos para portfólio.
